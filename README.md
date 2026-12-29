@@ -1,189 +1,155 @@
-
-<!-- ====================================================== -->
-<!-- AZFAR SHAIKH | CYAN FUTURISTIC PORTFOLIO               -->
-<!-- ====================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,20:031525,45:064E63,70:0891B2,85:06B6D4,100:020617&height=190&section=header&text=HI%2C%20THIS%20IS%20AZFAR%20SHAIKH&fontSize=38&fontColor=E0FFFF&animation=twinkling&fontAlignY=40&desc=AI%20ENGINEERING%20%7C%20FULL%20STACK%20%7C%20DATA%20SYSTEMS&descSize=12&descAlignY=65&descColor=67E8F9" width="100%" alt="Neon cyan futuristic portfolio header"/>
+<img src="assets/azfar-engineer-bot.svg" width="100%" alt="Azfar Shaikh — engineer mode online, animated robot and circuit-board dashboard" />
 
-<br/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1100&color=A9F74C&center=true&vCenter=true&width=720&height=38&lines=Building+AI+agents+%26+intelligent+workflows;Engineering+full-stack+products;Exploring+efficient+AI+on+edge+devices" alt="AI agents, full-stack products and efficient edge AI" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&height=60&lines=Hi%2C+this+is+Azfar+Shaikh;AI+Engineer;Full+Stack+Developer;Data+Science+Researcher;Building+Intelligent+Systems" alt="Animated developer introduction"/>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-182516?style=for-the-badge&logo=linkedin&logoColor=B6FF54)](https://www.linkedin.com/in/azfar-shaikh-04063a29b) [![Portfolio](https://img.shields.io/badge/GITHUB-Projects-182516?style=for-the-badge&logo=github&logoColor=B6FF54)](https://github.com/Azfarsh?tab=repositories) [![Email](https://img.shields.io/badge/EMAIL-Contact-132225?style=for-the-badge&logo=gmail&logoColor=78E4EE)](mailto:azfarshaikh7860@gmail.com)
 
-<br/><br/>
-
-<a href="https://linkedin.com/in/azfar-shaikh-04063a29b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0891B2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:azfarshaikh7860@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-164E63?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Azfarsh?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-083344?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Projects"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Azfarsh&style=flat-square&color=0891B2&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/Azfarsh?style=flat-square&color=0891B2&label=FOLLOWERS" alt="GitHub followers"/>
+**[Projects](#02--project-quest-log) · [Tech stack](#03--skill-tree) · [Research](#04--research-lab) · [Activity](#05--github-activity)**
 
 </div>
 
----
+## 01 / System profile
 
-## `01` — SYSTEM PROFILE
+I build AI-powered software and practical automation systems, from model and workflow design to APIs, data pipelines, user interfaces and deployment. I'm pursuing a **Research Master's in Data Science at Hochschule Bielefeld (HSBI), Germany**.
 
-<div align="center">
+| Current focus | Building experience |
+| :--- | :--- |
+| **AI & ML** — agents, LLM orchestration, RAG, computer vision | **Axel AI** — conversational data wrangling and Excel workflows |
+| **Automation** — workflow execution, integrations, reproducibility | **Agency OS** — CLI skills, Python tools and voice workflows |
+| **Full stack** — frontend, backend, databases and cloud | **Printmax** — founded and built a campus printing SaaS |
+| **Research** — efficient inference and edge AI | **HSBI** — investigating object detection on constrained devices |
 
-### 👋 Hi, I'm Azfar Shaikh
+> **Open to:** working-student opportunities in AI engineering, software development, data engineering and applied research.
 
-**AI Engineer · Full Stack Developer · Data Science Researcher**
+## 02 / Project quest log
 
-*Building intelligent systems that turn complex problems into practical products.*
-
-</div>
-
-I'm a developer focused on **AI agents, LLM-powered applications, data engineering, and full-stack product development**. I enjoy working across the development lifecycle, from designing AI workflows to building APIs, integrating databases, and delivering usable interfaces.
-
-- 🤖 **AI Engineering:** Agentic workflows, LLMs, RAG, and AI automation.
-- ⚙️ **Data Engineering:** ETL pipelines, data ingestion, transformation, and validation.
-- 🌐 **Full Stack Development:** Responsive interfaces, backend APIs, and database integration.
-- 🚀 **Product Building:** Founder of Printmax, a student-focused printing SaaS platform.
-- 🔬 **Research:** Exploring reliable AI systems and intelligent data processing.
-
-<div align="center">
-
-| 🎓 Education | 🚀 Entrepreneurship |
-|:---:|:---:|
-| **M.Sc. Data Science (Research Master)** | **Founder of Printmax** |
-| Hochschule Bielefeld (HSBI), Germany | Printing SaaS adopted by 100+ students in Pune |
-| 2026–2028 expected | Student-focused product |
-
-</div>
-
----
-
-## `02` — TECHNOLOGY ARSENAL
-
-<div align="center">
-
-### Artificial Intelligence & Data Science
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" alt="AI and data science technologies"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/LangChain-164E63?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/LangGraph-083344?style=flat-square" alt="LangGraph"/>
-<img src="https://img.shields.io/badge/Google_Gemini-0891B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
-<img src="https://img.shields.io/badge/RAG-0E7490?style=flat-square" alt="RAG"/>
-<img src="https://img.shields.io/badge/LangSmith-164E63?style=flat-square" alt="LangSmith"/>
-<img src="https://img.shields.io/badge/Pandas-155E75?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,bootstrap,vite&theme=dark" alt="Frontend technologies"/>
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,express&theme=dark" alt="Backend technologies"/>
-
-### Databases, Cloud & DevOps
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,redis,docker,git,github&theme=dark" alt="Database and DevOps technologies"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Celery-Task_Queues-164E63?style=flat-square&logo=celery&logoColor=white" alt="Celery"/>
-<img src="https://img.shields.io/badge/Cloudflare-Cloud_Infrastructure-0891B2?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
-<img src="https://img.shields.io/badge/Mage_AI-Data_Orchestration-0E7490?style=flat-square" alt="Mage AI"/>
-<img src="https://img.shields.io/badge/REST_APIs-Integrations-0891B2?style=flat-square" alt="REST APIs"/>
-
-</div>
-
----
-
-## `03` — FEATURED PROJECTS
-
-<div align="center">
-
-*Selected work across AI engineering, automation, and full-stack applications.*
-
-</div>
+*Explore the projects below; expand technical notes to see what the systems actually do.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 Axel AI
+### 🟢 01 · Axel AI
+**Agentic data wrangling & Excel tools**
 
-**Agentic LLM Data Wrangling Platform**
+![AI](https://img.shields.io/badge/AI_ENGINEERING-182516?style=flat-square) ![Data](https://img.shields.io/badge/DATA_PIPELINES-132225?style=flat-square)
 
-A natural-language-driven platform that helps users clean and transform CSV and Excel datasets using AI agents.
+Turns natural-language requests into reproducible transformations for CSV and Excel data. Gemini plans; Python executes on real data.
 
-- Multi-agent processing and validation
-- LLM-generated transformation plans
-- Deterministic Pandas transformations
-- RAG-based dataset context
-- AI-assisted Excel workflows
+**Stack:** Python · FastAPI · Gemini · Pandas · React
 
-**Stack:** React · FastAPI · Gemini · Pandas · Plotly
+[→ Explore source](https://github.com/Azfarsh/Llama-wrangler)
 
-<a href="https://github.com/Azfarsh/Llama-wrangler"><img src="https://img.shields.io/badge/VIEW_SOURCE-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Axel AI source code"/></a>
+<details><summary><b>View technical details</b></summary>
+
+- Dataset profiling and context retrieval (RAG)
+- Structured LLM plans and validated pandas execution
+- Excel formulas, dashboard sheets, charts, and script export
+- Session context for follow-up requests
+
+</details>
 
 </td>
 <td width="50%" valign="top">
 
-### 🖨️ Printmax
+### 🟢 02 · Agency OS
+**AI-powered workflow automation**
 
-**On-Demand Printing SaaS**
+![Agent](https://img.shields.io/badge/AGENT_WORKFLOWS-182516?style=flat-square) ![Automation](https://img.shields.io/badge/AUTOMATION-132225?style=flat-square)
 
-A student-focused platform connecting college students with nearby print shops.
+CLI-first agency workflows integrating agent skills, Python tools, persistent Markdown state and voice-driven actions. Built on AIS-OS.
 
-- Remote print ordering
-- Token-based notifications
-- Order tracking
-- Nearby print-shop discovery
-- Cloud-backed file storage
+**Stack:** Python · Claude Code · ElevenLabs · Markdown
 
-**Impact:** Adopted by 100+ students in Pune.
+[→ Explore source](https://github.com/Azfarsh/AI-OS)
 
-**Stack:** Django · Firebase · Google Maps API · Cloudflare
+<details><summary><b>View technical details</b></summary>
 
-<a href="https://github.com/Azfarsh/smartp"><img src="https://img.shields.io/badge/VIEW_SOURCE-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Printmax source code"/></a>
+- Client onboarding and document-generation workflows
+- Automated proposal and reporting tools
+- Voice-controlled tool invocation and CLI testing
+- Environment-based integration configuration
+
+</details>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🩺 Scanova
+### 🟢 03 · Printmax
+**Campus printing SaaS**
 
-**AI-Assisted Healthcare Platform**
+![SaaS](https://img.shields.io/badge/PRODUCT_ENGINEERING-182516?style=flat-square) ![Cloud](https://img.shields.io/badge/CLOUD-132225?style=flat-square)
 
-A full-stack healthcare application exploring AI-assisted screening and digital patient services.
+Founded a platform connecting students with nearby print shops, piloted on college campuses in Pune.
 
-- Voice-based Parkinson's screening
-- Chest X-ray disease detection
-- Patient dashboards
-- Doctor discovery
+**Stack:** Django · Cloudflare · Firebase · Maps APIs
 
-**Stack:** React · Flask · TensorFlow · IBM Cloud · Express.js
+[→ Explore source](https://github.com/Azfarsh/smartp) · [Website](https://printmax.in)
 
-<a href="https://github.com/Azfarsh/Scanova3"><img src="https://img.shields.io/badge/VIEW_SOURCE-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Scanova source code"/></a>
+<details><summary><b>View technical details</b></summary>
+
+- Customer ordering, order tracking and notifications
+- Vendor workflows and file storage
+- Backend APIs, cloud integration and print-shop discovery
+
+</details>
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 AscendMentor
+### 🟢 04 · Scanova
+**AI-assisted healthcare research prototype**
 
-**AI Career Development Platform**
+![ML](https://img.shields.io/badge/MACHINE_LEARNING-182516?style=flat-square) ![Backend](https://img.shields.io/badge/BACKEND-132225?style=flat-square)
 
-An AI-powered mentorship platform designed to help learners plan and improve their careers.
+Collaborative healthcare screening prototype exploring voice analysis, medical images and digital patient services. My role: backend development.
 
-- Skill-gap analysis
-- Personalized learning roadmaps
-- Resume feedback
-- Mock interview guidance
+**Stack:** Python · TypeScript · TensorFlow · IBM Cloud
 
-**Stack:** React · Tailwind CSS · Node.js · Express · Firebase · Gemini
+[→ Explore source](https://github.com/Azfarsh/Scanova3)
 
-<a href="https://github.com/Azfarsh/Ascend-Mentor"><img src="https://img.shields.io/badge/VIEW_SOURCE-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="AscendMentor source code"/></a>
+<details><summary><b>View technical details</b></summary>
+
+- Voice-based Parkinson's screening research
+- Image-based medical screening experiments
+- Dashboard and backend integration
+- IBM SkillsBuild AI Hackathon top-10 team
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🟢 05 · AscendMentor
+**AI career development platform**
+
+![App](https://img.shields.io/badge/FULL_STACK-182516?style=flat-square) ![LLM](https://img.shields.io/badge/LLM_APIS-132225?style=flat-square)
+
+Personalized skill-gap assessments, learning roadmaps, resume feedback and mock interviews powered by Gemini APIs.
+
+**Stack:** React · Tailwind CSS · Node.js · Firebase · Gemini
+
+[→ Explore source](https://github.com/Azfarsh/Ascend-Mentor)
+
+</td>
+<td width="50%" valign="top">
+
+### 🟢 06 · Data science lab
+**Hands-on ML experiments**
+
+![Data](https://img.shields.io/badge/DATA_SCIENCE-182516?style=flat-square) ![ML](https://img.shields.io/badge/ML_EXPERIMENTS-132225?style=flat-square)
+
+Practical explorations of data analysis, classification and time-series forecasting with reproducible Python workflows.
+
+**Stack:** Python · Pandas · scikit-learn · ARIMA · LSTM
+
+[→ Explore source](https://github.com/Azfarsh/Data-Science-Internship)
 
 </td>
 </tr>
@@ -191,70 +157,76 @@ An AI-powered mentorship platform designed to help learners plan and improve the
 
 <div align="center">
 
-<a href="https://github.com/Azfarsh?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-083344?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Explore all projects"/></a>
+[![More work](https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-182516?style=for-the-badge&logo=github&logoColor=B6FF54)](https://github.com/Azfarsh?tab=repositories)
+
+</div>
+
+## 03 / Skill tree
+
+<div align="center">
+
+**AI & data**
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" alt="Python, TensorFlow, scikit-learn" />
+
+Tabular data · Pandas · LLMs · LangChain · LangGraph · RAG · Gemini · Ollama
+
+**Full-stack engineering**
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite,nodejs,express,django,fastapi,flask&theme=dark&perline=5" alt="React, TypeScript, JavaScript, Tailwind, Vite, Node, Express, Django, FastAPI, Flask" />
+
+**Infrastructure, automation & databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,redis,docker,git,github,cloudflare&theme=dark&perline=5" alt="PostgreSQL, MySQL, MongoDB, Firebase, Redis, Docker, Git, GitHub, Cloudflare" />
+
+REST APIs · workflow orchestration · ETL · CI/CD · cloud deployment
+
+</div>
+
+<details><summary><b>🔧 Engineering toolbox / expand</b></summary>
+
+| Layer | Tools and concepts |
+| :--- | :--- |
+| Agent systems | Gemini, Ollama, LangChain, LangGraph, context retrieval, structured outputs |
+| Data engineering | Pandas, data profiling, ETL, transformation, validation, Excel workflows |
+| Backend | FastAPI, Django, Node.js, Express, REST APIs, Celery |
+| Frontend | React, TypeScript, Vite, Tailwind, responsive UI |
+| DevOps | Docker, Git, Cloudflare, Firebase, PostgreSQL |
+| Edge AI research | model compression, quantization, FPGA / HLS experimentation |
+
+</details>
+
+## 04 / Research lab
+
+**Current mission:** Efficient execution of object detection on edge devices. Exploring the accuracy, latency and resource trade-offs of compact vision models and hardware acceleration as part of my Research Master's at HSBI.
+
+- **M.Sc. Data Science (Research Master)** — Hochschule Bielefeld, Germany (2026–2028 expected)
+- **B.E. Information Technology** — Sinhgad College of Engineering, India
+- **Publication:** *LLAMA Wrangler: An Intelligent and Secure Data Wrangling Platform Using LLM* (IJSREM, 2025). [DOI](https://doi.org/10.55041/IJSREM53468)
+- **IBM SkillsBuild AI Hackathon** — top-10 team
+
+## 05 / GitHub activity
+
+<div align="center">
+
+[![GitHub followers](https://img.shields.io/github/followers/Azfarsh?style=flat-square&color=76B900&label=FOLLOWERS)](https://github.com/Azfarsh?tab=followers) [![Profile views](https://komarev.com/ghpvc/?username=Azfarsh&style=flat-square&color=76B900&label=PROFILE+VIEWS)](https://github.com/Azfarsh)
+
+[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=Azfarsh&show_icons=true&hide_border=true&bg_color=10191A&title_color=B6FF54&icon_color=78E4EE&text_color=DCE9DE)](https://github.com/Azfarsh)
+
+[![Language overview](https://github-readme-stats.vercel.app/api/top-langs/?username=Azfarsh&layout=compact&hide_border=true&bg_color=10191A&title_color=B6FF54&text_color=DCE9DE)](https://github.com/Azfarsh?tab=repositories)
+
+[→ View actual contributions and recent activity](https://github.com/Azfarsh#js-contribution-activity)
 
 </div>
 
 ---
 
-## `04` — GITHUB ANALYTICS
-
 <div align="center">
 
-<a href="https://github.com/Azfarsh">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Azfarsh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics"/>
-</a>
-<a href="https://github.com/Azfarsh">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azfarsh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages"/>
-</a>
+**LET'S BUILD SOMETHING THAT SOLVES A REAL PROBLEM.**
+
+[Contact me](mailto:azfarshaikh7860@gmail.com) · [LinkedIn](https://www.linkedin.com/in/azfar-shaikh-04063a29b) · [All repos](https://github.com/Azfarsh?tab=repositories)
 
 </div>
 
----
-
-## `05` — ACHIEVEMENTS & RESEARCH
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/IBM_SKILLBUILD-9TH_RANK-0891B2?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM SkillBuild achievement"/>
-<img src="https://img.shields.io/badge/FOUNDER-PRINTMAX-164E63?style=for-the-badge" alt="Printmax founder"/>
-<img src="https://img.shields.io/badge/RESEARCH-PUBLICATION-0E7490?style=for-the-badge" alt="Research publication"/>
-
-</div>
-
-### 📄 Research Publication
-
-**LLAMA Wrangler: An Intelligent and Secure Data Wrangling Platform Using LLM**
-
-International Journal of Scientific Research in Engineering and Management, 2025.
-
-**DOI:** [10.55041/IJSREM53468](https://doi.org/10.55041/IJSREM53468)
-
-### 🎓 Academic Background
-
-- **M.Sc. Data Science (Research Master)** — Hochschule Bielefeld (HSBI), Germany.
-- **B.E. Information Technology** — Sinhgad College of Engineering, India.
-
----
-
-## `06` — LET'S BUILD SOMETHING
-
-<div align="center">
-
-### 💡 Have an idea? Let's engineer it.
-
-Interested in AI engineering, intelligent automation, data systems, research, and building useful software products.
-
-<br/><br/>
-
-<a href="https://linkedin.com/in/azfar-shaikh-04063a29b"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:azfarshaikh7860@gmail.com"><img src="https://img.shields.io/badge/CONTACT_ME-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Azfarsh"><img src="https://img.shields.io/badge/EXPLORE_GITHUB-083344?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub"/></a>
-
-<br/><br/>
-
-**BUILD THOUGHTFULLY. AUTOMATE INTELLIGENTLY. DELIVER IMPACT.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,20:031525,45:064E63,70:0891B2,85:06B6D4,100:020617&height=110&section=footer&animation=twinkling" width="100%" alt="Neon cyan futuristic footer"/>
-
-</div>
+<!-- Previous cyan README retained in Git history: 98fc490c689100cd498ade402dbbb86921726113. -->
