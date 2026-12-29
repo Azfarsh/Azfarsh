@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/azfar-engineer-bot.svg" width="100%" alt="Azfar Shaikh — AI engineering and software development" />
+<img src="https://raw.githubusercontent.com/Azfarsh/Azfarsh/8767c720350bdb93ed3ad984434f07f312f05314/assets/azfar-engineer-bot.svg" width="100%" alt="Azfar Shaikh — AI engineering and software development" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1100&color=A9F74C&center=true&vCenter=true&width=720&height=38&lines=AI+agents+%26+intelligent+workflows;Full-stack+software+development;Efficient+AI+on+edge+devices" alt="AI agents, full-stack software and efficient edge AI" />
 
@@ -175,20 +175,46 @@ Practical explorations of data analysis, classification and time-series forecast
 
 ## Technical skills
 
-| Area | Technologies |
-| :--- | :--- |
-| **AI & data** | <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" alt="Python, TensorFlow, scikit-learn" /> <br/> Pandas · LLMs · LangChain · LangGraph · RAG · Gemini · Ollama |
-| **Full stack** | <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite,nodejs,express,django,fastapi,flask&theme=dark&perline=5" alt="React, TypeScript, JavaScript, Tailwind, Vite, Node, Express, Django, FastAPI, Flask" /> <br/> REST APIs · responsive applications · backend services |
-| **Infrastructure & data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,redis,docker,git,github,cloudflare&theme=dark&perline=5" alt="PostgreSQL, MySQL, MongoDB, Firebase, Redis, Docker, Git, GitHub, Cloudflare" /> <br/> ETL · workflow orchestration · deployment |
+### AI & machine learning
 
-<details><summary>More engineering experience</summary>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" height="48" alt="Python, TensorFlow, scikit-learn" />
 
-- Agent workflows, context retrieval, structured outputs, model APIs
-- Data profiling, transformation, validation and Excel workflows
-- REST APIs, cloud storage, relational databases, task queues
-- Model compression, quantization and FPGA/HLS experimentation
+**Python · TensorFlow · scikit-learn · Pandas**  
+Machine learning, computer vision, model training and evaluation.
 
-</details>
+### AI agents & automation
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-222222?style=for-the-badge&logo=ollama&logoColor=white)
+
+**LangChain · LangGraph · Gemini · Ollama · RAG**  
+LLM orchestration, context retrieval, structured outputs and workflow automation.
+
+### Full-stack development
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite&theme=dark" height="48" alt="React, TypeScript, JavaScript, Tailwind CSS, Vite" />
+
+**Frontend:** React · TypeScript · JavaScript · Tailwind CSS · Vite
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,flask&theme=dark" height="48" alt="Node.js, Express, Django, FastAPI, Flask" />
+
+**Backend:** Node.js · Express · Django · FastAPI · Flask · REST APIs
+
+### Databases, cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,redis&theme=dark" height="48" alt="PostgreSQL, MySQL, MongoDB, Firebase, Redis" />
+
+**Data:** PostgreSQL · MySQL · MongoDB · Firebase · Redis
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,cloudflare&theme=dark" height="48" alt="Docker, Git, GitHub, Cloudflare" />
+
+**Infrastructure:** Docker · Git · GitHub · Cloudflare · ETL · Deployment
+
+### Edge AI & hardware research
+
+**FPGA · Vivado · Vitis HLS · Model compression · Quantization**  
+Exploring efficient inference, latency and resource utilization on constrained devices.
 
 ## Research and education
 
@@ -203,7 +229,7 @@ I'm currently exploring efficient object detection on edge devices, including th
 
 <div align="center">
 
-[![GitHub followers](https://img.shields.io/github/followers/Azfarsh?style=flat-square&color=76B900&label=Followers)](https://github.com/Azfarsh?tab=followers) [![Profile views](https://komarev.com/ghpvc/?username=Azfarsh&style=flat-square&color=76B900&label=Profile+views)](https://github.com/Azfarsh)
+[![GitHub followers](https://img.shields.io/github/followers/Azfarsh?style=flat-square&color=76B900&label=Followers)](https://github.com/Azfarsh?tab=followers)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Azfarsh/Azfarsh/output/github-contribution-grid-snake-dark.svg" />
