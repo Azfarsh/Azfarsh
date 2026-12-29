@@ -175,46 +175,76 @@ Practical explorations of data analysis, classification and time-series forecast
 
 ## Technical skills
 
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
 ### AI & machine learning
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" height="42" alt="Python, TensorFlow, scikit-learn" />
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" height="48" alt="Python, TensorFlow, scikit-learn" />
+**Python · TensorFlow · scikit-learn · Pandas**
 
-**Python · TensorFlow · scikit-learn · Pandas**  
 Machine learning, computer vision, model training and evaluation.
 
+</td>
+<td width="50%" valign="top">
+
 ### AI agents & automation
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-222222?style=for-the-badge&logo=ollama&logoColor=white)
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-222222?style=for-the-badge&logo=ollama&logoColor=white)
+**LangChain · LangGraph · Gemini · Ollama · RAG**
 
-**LangChain · LangGraph · Gemini · Ollama · RAG**  
-LLM orchestration, context retrieval, structured outputs and workflow automation.
+LLM orchestration, context retrieval, structured outputs and automated workflows.
 
-### Full-stack development
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite&theme=dark" height="48" alt="React, TypeScript, JavaScript, Tailwind CSS, Vite" />
+### Frontend development
+<img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite&theme=dark" height="42" alt="React, TypeScript, JavaScript, Tailwind CSS, Vite" />
 
-**Frontend:** React · TypeScript · JavaScript · Tailwind CSS · Vite
+**React · TypeScript · JavaScript · Tailwind CSS · Vite**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,flask&theme=dark" height="48" alt="Node.js, Express, Django, FastAPI, Flask" />
+Responsive interfaces and accessible web applications.
 
-**Backend:** Node.js · Express · Django · FastAPI · Flask · REST APIs
+</td>
+<td width="50%" valign="top">
 
-### Databases, cloud & DevOps
+### Backend development
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,flask&theme=dark" height="42" alt="Node.js, Express, Django, FastAPI, Flask" />
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,redis&theme=dark" height="48" alt="PostgreSQL, MySQL, MongoDB, Firebase, Redis" />
+**Node.js · Express · Django · FastAPI · Flask**
 
-**Data:** PostgreSQL · MySQL · MongoDB · Firebase · Redis
+REST APIs, service integration and data-driven applications.
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,cloudflare&theme=dark" height="48" alt="Docker, Git, GitHub, Cloudflare" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Infrastructure:** Docker · Git · GitHub · Cloudflare · ETL · Deployment
+### Data, cloud & DevOps
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,redis&theme=dark" height="38" alt="PostgreSQL, MySQL, MongoDB, Firebase, Redis" />
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,cloudflare&theme=dark" height="38" alt="Docker, Git, GitHub, Cloudflare" />
+
+**PostgreSQL · MySQL · MongoDB · Firebase · Redis · Docker · Git · GitHub · Cloudflare**
+
+ETL pipelines, deployment and infrastructure.
+
+</td>
+<td width="50%" valign="top">
 
 ### Edge AI & hardware research
+![FPGA](https://img.shields.io/badge/FPGA-467A21?style=for-the-badge) ![Vivado](https://img.shields.io/badge/Vivado-9A1B24?style=for-the-badge) ![Vitis HLS](https://img.shields.io/badge/Vitis_HLS-14606B?style=for-the-badge)
 
-**FPGA · Vivado · Vitis HLS · Model compression · Quantization**  
-Exploring efficient inference, latency and resource utilization on constrained devices.
+**FPGA · Vivado · Vitis HLS · Model compression · Quantization**
+
+Efficient inference, latency and resource utilization on constrained devices.
+
+</td>
+</tr>
+</table>
 
 ## Research and education
 
